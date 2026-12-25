@@ -166,7 +166,7 @@ def PMJPL(
     lambda_Jkg : Raster or np.ndarray, optional
         Latent heat of vaporization (J/kg).
     gamma_Jkg : Raster, np.ndarray, or float, optional
-        Psychrometric constant (J/kg).
+        Psychrometric constant (Pa/K).
     gl_sh : Raster or np.ndarray, optional
         Leaf conductance to sensible heat.
     CL : Raster or np.ndarray, optional
@@ -487,6 +487,7 @@ def PMJPL(
         rhrc=rhrc,
         fwet=fwet,
         rvc=rvc,
+        gamma_Pa=gamma_Jkg,
     )
     
     check_distribution(LE_interception_Wm2, "LE_interception_Wm2")
@@ -590,6 +591,7 @@ def PMJPL(
         ra=ra,
         fwet=fwet,
         rs=rs,
+        gamma_Pa=gamma_Jkg,
     )
 
     check_distribution(LE_canopy_Wm2, "LE_canopy_Wm2")
@@ -646,6 +648,7 @@ def PMJPL(
         ras=ras,
         fwet=fwet,
         rtot=rtot,
+        gamma_Pa=gamma_Jkg,
     )
 
     check_distribution(wet_soil_evaporation_Wm2, "wet_soil_evaporation_Wm2")
@@ -662,6 +665,7 @@ def PMJPL(
         ras=ras,
         fwet=fwet,
         rtot=rtot,
+        gamma_Pa=gamma_Jkg,
     )
 
     check_distribution(potential_soil_evaporation_Wm2, "potential_soil_evaporation_Wm2")
