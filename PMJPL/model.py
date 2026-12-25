@@ -415,7 +415,7 @@ def PMJPL(
 
     # calculate gamma term if it's not given
     if gamma_Jkg is None:
-        # calculate psychrometric gamma in Joules per kilogram
+        # calculate the psychrometric constant in Pascal per kelvin
         gamma_Jkg = calculate_gamma(
             Ta_C=Ta_C,
             Ps_Pa=Ps_Pa,
